@@ -1,0 +1,14 @@
+torch>=2.2
+numpy>=1.26
+pyyaml>=6.0
+pandas>=2.2
+matplotlib>=3.7
+tqdm>=4.66
+kubernetes>=29.0.0
+requests>=2.32
+fastapi>=0.111
+uvicorn>=0.30
+prometheus-client>=0.20
+scipy>=1.13
+mergedeep>=1.3.4
+typing_extensions>=4.12

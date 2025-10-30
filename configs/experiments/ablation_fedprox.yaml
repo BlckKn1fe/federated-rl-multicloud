@@ -1,0 +1,7 @@
+# Evaluate FedProx vs FedAvg under skewed regional loads
+inherit: configs/experiments/small_demo.yaml
+federation:
+  algorithm: fedprox
+  mu: 0.1
+experiment_name: ablation_fedprox
+output_dir: results/ablation_fedprox

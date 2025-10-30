@@ -1,0 +1,34 @@
+seed: 42
+experiment_name: small_demo
+timesteps: 2000
+log_interval: 100
+regions: 3
+nodes_per_region: 6
+tasks:
+  arrival_rate: 2.0   # Poisson lambda per step
+  service_rate: 2.5
+  mix: [cpu, io, net]
+reward:
+  latency_weight: 0.6
+  slo_violation_weight: 0.25
+  cost_weight: 0.1
+  carbon_weight: 0.05
+federation:
+  rounds: 5
+  clients_per_round: 3
+  algorithm: fedavg   # fedavg | fedprox
+  mu: 0.01            # fedprox proximal term
+rl:
+  algo: ppo
+  rollout_steps: 128
+  epochs: 3
+  gamma: 0.99
+  lam: 0.95
+  clip: 0.2
+  lr: 3e-4
+integrations:
+  mode: dry           # dry | live
+  kubernetes: configs/integrations/k8s_dry.yaml
+  openstack: configs/integrations/openstack_dry.yaml
+  prometheus: configs/integrations/prometheus.yml
+output_dir: results/small_demo

@@ -1,0 +1,6 @@
+global:
+  scrape_interval: 5s
+scrape_configs:
+  - job_name: 'frl-sim'
+    static_configs:
+      - targets: ['frl:8000']

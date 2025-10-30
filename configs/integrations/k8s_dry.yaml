@@ -1,0 +1,10 @@
+mode: dry
+namespace: default
+scaling_limits:
+  min_replicas: 1
+  max_replicas: 10
+deployments:
+  - name: "lb-gateway"
+    selector: { app: "lb" }
+  - name: "compute-node"
+    selector: { app: "compute" }

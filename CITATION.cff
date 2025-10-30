@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Federated Reinforcement Learning for Multi-Cloud Load Balancing and Task Scheduling"
+authors:
+  - family-names: "YourLastName"
+    given-names: "YourFirstName"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "0.1.0"
+date-released: "2025-10-29"
+keywords: [federated learning, reinforcement learning, multi-cloud, scheduling, load balancing]
+license: "MIT"

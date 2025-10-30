@@ -1,0 +1,13 @@
+mode: dry
+endpoint: "http://openstack.local"
+project: "demo"
+quota:
+  cores: 64
+  ram: 256000
+flavors:
+  - name: m4.large
+    vcpus: 2
+    ram: 8192
+  - name: c5.2xlarge
+    vcpus: 8
+    ram: 16384

@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  frl:
+    build: .
+    environment:
+      - INTEGRATION_MODE=dry
+    volumes:
+      - ./:/app
+  prometheus-stub:
+    image: prom/prometheus
+    command: ["--config.file=/etc/prometheus/prometheus.yml"]
+    volumes:
+      - ./configs/integrations/prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"

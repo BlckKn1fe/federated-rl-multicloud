@@ -1,0 +1,9 @@
+def test_imports():
+    import src.run_experiment
+    import src.envs.multicloud_env
+    import src.federated.client
+    import src.federated.server
+    import src.models.policy
+    import src.rl.ppo
+    import src.tools.plot_results
+    assert True
